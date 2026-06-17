@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reusable Architecture - Single JS File</title>
+    <style>
+        /* CSS Embedded inside HTML */
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            background-color: #0b1329;
+            color: #f1f5f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .module-card {
+            background-color: #1c2541;
+            border: 1px solid #3b82f6;
+            padding: 30px;
+            border-radius: 12px;
+            max-width: 400px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+        h1 {
+            color: #38bdf8;
+            margin-top: 0;
+            font-size: 24px;
+        }
+        p {
+            color: #64748b;
+            font-size: 14px;
+        }
+        input {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            background-color: #0b1329;
+            border: 1px solid #475569;
+            border-radius: 6px;
+            color: white;
+            font-size: 16px;
+            box-sizing: border-box;
+            outline: none;
+        }
+        .btn-group {
+            display: flex;
+            gap: 10px;
+        }
+        button {
+            flex: 1;
+            padding: 12px;
+            background-color: #3b82f6;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-weight: bold;
+            font-size: 15px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+        button:hover { background-color: #2563eb; }
+        
+        #outputResult {
+            margin-top: 25px;
+            font-size: 20px;
+            font-weight: bold;
+            min-height: 28px;
+            font-family: monospace;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="module-card">
+        <h1>Modular Calculator</h1>
+        <p>Demonstrating reusable backend logic contained within a single JavaScript file infrastructure.</p>
+
+        <input type="number" id="numberInput" placeholder="Enter a number...">
+        
+        <div class="btn-group">
+            <button id="squareBtn">Run Square</button>
+            <button id="cubeBtn">Run Cube</button>
+        </div>
+
+        <div id="outputResult"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
